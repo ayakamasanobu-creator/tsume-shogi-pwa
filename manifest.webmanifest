@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "天昇・三段立体詰将棋 三百選",
+  "short_name": "三段詰将棋",
+  "description": "三段9×9×3立体盤で挑む、全300問の立体詰将棋。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100c09",
+  "theme_color": "#100c09",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
